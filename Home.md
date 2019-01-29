@@ -1,5 +1,5 @@
 # Welcome to the AR-Poker-Hand-Identifier wiki!
 
 ## Table of Contents
-### [[Collin's Notes]]
+### [[Dietz's Notes]]
 ### [[Chen's Notes]]
