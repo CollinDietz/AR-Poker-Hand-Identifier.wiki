@@ -47,3 +47,17 @@ Challenges are important (i.e. what client really wants). How would it scale fun
 Figure out how to look at all 5 cards and split. ML has issues picking all five out, can ID poker, but not the hand
 
 End of april/beginning of may client will be out of country 
+
+# First Standup
+
+Last week:
+* Met with customer (notes above)
+* Made Repo
+
+This Week:
+* PR for default app under review
+* PR for continous Integration (Travis-Ci) up and working, need to extend for multiple phones
+* Worked on requirements doc
+
+Roadblocks:
+* N/A
