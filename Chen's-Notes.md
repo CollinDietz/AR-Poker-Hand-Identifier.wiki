@@ -1,7 +1,19 @@
 # Developer Notes for Jia-Yi Chen
 
+## Week 2: Jan 28 - Feb 1
+* Set up GitHub as main platform for project.
+* SDLC team meeting at 2:00PM on Tuesday, January 29 to discuss beginning steps for project, documentation platform, etc.
+  * Collin gave a walkthrough on how to use a GitHub page for the project, e.g. structure, pull requests, requirements
+  * Discussed various add-ons to improve working experience on GitHub, e.g. ZenHub, Travis CI
+  * Established Tuesdays at 2:00PM as weekly meeting time.
+  * Discussed topics for upcoming SCRUM meeting with Jeff.
+  * Discussed plans for Requirements Elicitation/Use Case Modeling assignment.
+* Plans
+  * Meet to work on Requirements document.
+  * Explore GitHub and its functions
+
 ## Week 1: Jan 21 - Jan 25
-* Met with Patrick at 4:00PM on Friday, January 25  to discuss project details.
+* Met with Patrick at 4:00PM on Friday, January 25 to discuss project details.
   * Project consists of developing an app that is able to scan five cards and determine whether any poker hand combinations are present.
   * The project is in anticipation of AR glasses to help those in need (e.g. elderly) solve printer issues at home using AR.
   * CoreML and ARKit, which are both available through Apple, would be helpful to use.
