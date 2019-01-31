@@ -1,4 +1,6 @@
+***Notes From First Meeting***
 Project Reqs
+
 iOS is good
 Identify whole hand at once
 Consistent camera height 
@@ -9,7 +11,7 @@ Rules are irrelevant, five card hand
 End goal includes documentation about possible hangups for future development
 
 
-Contact info
-Email is fine
-Slack will be good as well
-End of April- 1st week of may - out of town
+***Notes on First Stand Up Meeting***
+Last weeks accomplishments: Established first contact with client, made team GitHub page, added Travis CI for build and testing purposes, added zen hub for agile integration
+Next week's goals: Create initial default app build, delegate work flow on future tasks
+Potential Roadblocks: N/A
