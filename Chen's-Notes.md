@@ -1,7 +1,6 @@
 # Developer Notes for Jia-Yi Chen
 
 ## Week 2: Jan 28 - Feb 1
-* Set up GitHub as main platform for project.
 * SDLC team meeting at 2:00PM on Tuesday, January 29 to discuss beginning steps for project, documentation platform, etc.
   * Collin gave a walkthrough on how to use a GitHub page for the project, e.g. structure, pull requests, requirements
   * Discussed various add-ons to improve working experience on GitHub, e.g. ZenHub, Travis CI
@@ -31,6 +30,8 @@
   * Past Android groups ran into problems with simulation.
   * Last semester's iOS group did most of their testing on the iPhone.
   * Client will be out of town at end of April through early May.
+* Set up GitHub as main platform for project.
+* Started developer notes on GitHub wiki.
 * Plans
   * Look into apple gift card recognition.
   * Meet with team to discuss next steps.
