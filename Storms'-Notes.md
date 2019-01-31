@@ -1,1 +1,37 @@
-I will post notes here:
+Initial meeting w/ Client 01/25/19:
+
+Patrick McDaniel, Lexmark
+
+Notes:
+* We will be tasked with developing an IOS app with the primary function of recognizing poker hands from a live image of a poker environment 
+* The overarching problem at hand is to marry two APIs - ARkit and coreML- to recognize individual poker cards, and subsequently hands)
+* This is a recurring 499 project from Lexmark. The last IOS team was only able to develop partial functionality - recognizing individual cards
+* We are to provide our own training data for coreML
+* For Lexmark, this will act as a proof-of-concept project with potential application in the digital recognization of physical parts on their products
+* We will need to consider the potential to expand beyond simply recognizing poker cards
+* We will continue to communicate with Patrick via Slack or in further in-person meetings
+------------------------------------------------------------------------------------------------------------------
+Stand-up meeting 01/30/19
+
+Classes were cancelled university-wide today, so we are recording progress here rather than our scheduled meeting with Jeff
+
+Last Week:
+
+* Met with Patrick from Lexmark to establish project goals, specifications, and future channels of communication
+
+This Week:
+
+* We've established a project repository at https://github.com/CollinDietz/AR-Poker-Hand-Identifier
+* We've met to discuss our initial thoughts including how we believe best to divide up labor
+* Collin has implemented Travis CI into our GitHub for continuous integration and automated testing 
+* Collin also integrated the ZenHub chrome plugin for easy online project management
+* We also have an early build of the IOS app uploaded to the repository
+* I have been familiarizing myself with GitHub and the two new technologies that Collin has included
+* We will work together to complete the Requirements Elicitation/Use Case Modeling assignment due on 01/31/19
+
+Roadblocks:
+
+* The project itself is pretty broad - it can be hard to decided where to dive in first
+
+
+
