@@ -19,5 +19,6 @@
   * Past Android groups ran into problems with simulation.
   * Last semester's iOS group did most of their testing on the iPhone.
   * Client will be out of town at end of April through early May.
-* Future
+* Plans
   * Look into apple gift card recognition.
+  * Meet with team to discuss next steps.
