@@ -1,4 +1,4 @@
-Initial meeting w/ Client 01/25/19:
+* * Initial meeting w/ Client 01/25/19:
 
 Patrick McDaniel, Lexmark
 
