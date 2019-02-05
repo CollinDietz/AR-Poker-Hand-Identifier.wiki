@@ -17,7 +17,7 @@
     * Work on being able to pipe image data from ARKit to be used in CoreML model.
     * Set up Travis CI to auto-upload stable releases to a common GoogleDrive/Dropbox for ease of access
   * Discuss topics for upcoming SCRUM meeting with Jeff.
-# **Plans**
+**Plans**
 * Work on Project Plan based on rubric.
 * Work on developing hand algorithm.
 
@@ -30,7 +30,7 @@
   * Discussed plans for Requirements Elicitation/Use Case Modeling assignment.
 * Completed Requirements document after seeking advice from Jeff on possible use cases.
 * Did not meet with Jeff for SCRUM meeting due to class cancellation.
-# **Plans**
+**Plans**
 * Explore GitHub and its functions.
 
 ## Week 1: Jan 21 - Jan 25
@@ -54,6 +54,6 @@
   * Client will be out of town at end of April through early May.
 * Set up GitHub as main platform for project.
 * Started developer notes on GitHub wiki.
-# **Plans**
+**Plans**
 * Look into apple gift card recognition.
 * Meet with team to discuss next steps.
