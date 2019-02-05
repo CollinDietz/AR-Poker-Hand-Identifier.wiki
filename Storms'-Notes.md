@@ -33,8 +33,8 @@ Roadblocks:
 Team meeting 02/05/19
 
 Things that we need to cover today:
-* When to update Patrick next (I vote we send him an update today with the Github link)
-* We need to start development. We have a functional app that begins to utilize ARkit, but to start development, we need to address HOW to move forward from there. 
+* We need to start development. We have a functional app that begins to utilize ARkit, but to start development, we need to address HOW to move forward from there 
 * Start brainstorming tasks that need to be completed, and in what order - so that we can populate the zenhub issue board for people to take on tasks
+* Check canvas deadlines for class related assignments and see if we need to run anything by Patrick related to project requirements. We also need to update Patrick and get him the Github link
 
 
