@@ -41,7 +41,15 @@ Things that we need to cover today:
 Meeting:
 * Sprint length is 2 weeks
 * Project plan assignment is due next Friday (02/15) - google doc started 
-* 
+* Sprint 1: "Somebody Message Patrick" 
+  * Generate training poker card data set 
+  * Get Travis CI to automatically post most up to date builds
+  * Develop hand-calculation algorithm from list of cards
+  * Be able to pipe image data in from ARkit API
+
+![](https://files.slack.com/files-pri/TFNPXFRME-FFY77SVAL/image_from_ios.jpg)
+
+------------------------------------------------------------------------------------------------------------------
 
 
 
