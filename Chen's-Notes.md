@@ -17,9 +17,9 @@
     * Work on being able to pipe image data from ARKit to be used in CoreML model.
     * Set up Travis CI to auto-upload stable releases to a common GoogleDrive/Dropbox for ease of access
   * Discuss topics for upcoming SCRUM meeting with Jeff.
-* **Plans**
-  * Work on Project Plan based on rubric.
-  * Work on developing hand algorithm.
+**Plans**
+* Work on Project Plan based on rubric.
+* Work on developing hand algorithm.
 
 ## Week 2: Jan 28 - Feb 1
 * SDLC team meeting at 2:00PM on Tuesday, January 29 to discuss beginning steps for project, documentation platform, etc.
@@ -30,8 +30,8 @@
   * Discussed plans for Requirements Elicitation/Use Case Modeling assignment.
 * Completed Requirements document after seeking advice from Jeff on possible use cases.
 * Did not meet with Jeff for SCRUM meeting due to class cancellation.
-* **Plans**
-  * Explore GitHub and its functions.
+**Plans**
+* Explore GitHub and its functions.
 
 ## Week 1: Jan 21 - Jan 25
 * Met with the client, Patrick McDaniel from Lexmark, at 4:00PM on Friday, January 25 in the class room to discuss project details.
@@ -54,6 +54,6 @@
   * Client will be out of town at end of April through early May.
 * Set up GitHub as main platform for project.
 * Started developer notes on GitHub wiki.
-* **Plans**
-  * Look into apple gift card recognition.
-  * Meet with team to discuss next steps.
+**Plans**
+* Look into apple gift card recognition.
+* Meet with team to discuss next steps.
