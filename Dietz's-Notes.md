@@ -61,3 +61,17 @@ This Week:
 
 Roadblocks:
 * N/A
+
+
+# 2/5 Meeting
+
+Things Done Since last time:
+Merged in Travis CI and Default app. Added Travis Slack notifications. Set up board more, added labels. Worked with storms to figure out how to deploy to phone. Discovered issues with certificates, made an apple id to sync them all (untested). Learned we can't use test flight without paying. 
+
+Action Items
+
+* Overall timeline
+* Sprint Goals
+* Class assignments
+* Update Patrick
+* Make sure everyone can deploy
