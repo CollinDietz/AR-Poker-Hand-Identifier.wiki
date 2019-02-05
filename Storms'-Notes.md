@@ -11,14 +11,14 @@ Notes:
 * We will need to consider the potential to expand beyond simply recognizing poker cards
 * We will continue to communicate with Patrick via Slack or in further in-person meetings
 ------------------------------------------------------------------------------------------------------------------
-Stand-up meeting 01/30/19
+* Stand-up meeting 01/30/19
 
-Classes were cancelled university-wide today, so we are recording progress here rather than our scheduled meeting with Jeff
+* Classes were cancelled university-wide today, so we are recording progress here rather than our scheduled meeting with Jeff
 
-Last Week:
+* Last Week:
 * Met with Patrick from Lexmark to establish project goals, specifications, and future channels of communication
 
-This Week:
+* This Week:
 * We've established a project repository at https://github.com/CollinDietz/AR-Poker-Hand-Identifier
 * We've met to discuss our initial thoughts including how we believe best to divide up labor
 * Collin has implemented Travis CI into our GitHub for continuous integration and automated testing 
@@ -26,7 +26,7 @@ This Week:
 * We also have an early build of the IOS app uploaded to the repository
 * I have been familiarizing myself with GitHub and the two new technologies that Collin has included
 * We will work together to complete the Requirements Elicitation/Use Case Modeling assignment due on 01/31/19
-Roadblocks:
+ Roadblocks:
 
 * The project itself is pretty broad - it can be hard to decided where to dive in first
 ------------------------------------------------------------------------------------------------------------------
