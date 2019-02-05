@@ -1,4 +1,4 @@
-* * Initial meeting w/ Client 01/25/19:
+Initial meeting w/ Client 01/25/19:
 
 Patrick McDaniel, Lexmark
 
@@ -11,7 +11,7 @@ Notes:
 * We will need to consider the potential to expand beyond simply recognizing poker cards
 * We will continue to communicate with Patrick via Slack or in further in-person meetings
 ------------------------------------------------------------------------------------------------------------------
-* Stand-up meeting 01/30/19
+Stand-up meeting 01/30/19
 
 * Classes were cancelled university-wide today, so we are recording progress here rather than our scheduled meeting with Jeff
 
