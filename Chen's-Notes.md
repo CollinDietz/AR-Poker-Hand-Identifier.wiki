@@ -1,5 +1,26 @@
 # Developer Notes for Jia-Yi Chen
 
+## Week 3: Feb 4 - Feb 8
+* SDLC team meeting at 2:00PM on Tuesday, February 5 in the Science Library.
+  * Established biweekly sprint sessions.
+  * Discussed next assignment, Project Plan, such as how to divide up work on it and when to work on it.
+  * Talked about the current status of the project; ensured everyone was on the same page regarding next steps.
+  * Discussed next update to Patrick.
+  * Created an initial problem tree to break down the project into workable parts.
+    * ML
+    * Posthand
+    * AR
+  * Briefly discussed UI designs.
+  * Sprint #1: "Somebody Message Patrick"
+    * Looking into generating a poker card training dataset for the ML.
+    * Develop an algorithm to calculate the different hands available from a set of given cards.
+    * Work on being able to pipe image data from ARKit to be used in CoreML model.
+    * Set up Travis CI to auto-upload stable releases to a common GoogleDrive/Dropbox for ease of access
+  * Discuss topics for upcoming SCRUM meeting with Jeff.
+* **Plans**
+  * Work on Project Plan based on rubric.
+  * Work on developing hand algorithm.
+
 ## Week 2: Jan 28 - Feb 1
 * SDLC team meeting at 2:00PM on Tuesday, January 29 to discuss beginning steps for project, documentation platform, etc.
   * Collin gave a walkthrough on how to use a GitHub page for the project, e.g. structure, pull requests, requirements
@@ -7,12 +28,13 @@
   * Established Tuesdays at 2:00PM as weekly meeting time.
   * Discussed topics for upcoming SCRUM meeting with Jeff.
   * Discussed plans for Requirements Elicitation/Use Case Modeling assignment.
-* Plans
-  * Meet to work on Requirements document.
-  * Explore GitHub and its functions
+* Completed Requirements document after seeking advice from Jeff on possible use cases.
+* Did not meet with Jeff for SCRUM meeting due to class cancellation.
+* **Plans**
+  * Explore GitHub and its functions.
 
 ## Week 1: Jan 21 - Jan 25
-* Met with Patrick at 4:00PM on Friday, January 25 to discuss project details.
+* Met with the client, Patrick McDaniel from Lexmark, at 4:00PM on Friday, January 25 in the class room to discuss project details.
   * Project consists of developing an app that is able to scan five cards and determine whether any poker hand combinations are present.
   * The project is in anticipation of AR glasses to help those in need (e.g. elderly) solve printer issues at home using AR.
   * CoreML and ARKit, which are both available through Apple, would be helpful to use.
@@ -32,6 +54,6 @@
   * Client will be out of town at end of April through early May.
 * Set up GitHub as main platform for project.
 * Started developer notes on GitHub wiki.
-* Plans
+* **Plans**
   * Look into apple gift card recognition.
   * Meet with team to discuss next steps.
