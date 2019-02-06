@@ -48,5 +48,10 @@ Sprint Items:
 3. Be able to pipe image data from ARkit (to be used in coreML model)
 4. Have Travis CI auto-upload stable releases to a common googledrive/dropbox for easy access
 
+------------------------------------------------------------------------------------------------------------------
+Stand-up Meeting 02/06/19
+
+
+
 
 
