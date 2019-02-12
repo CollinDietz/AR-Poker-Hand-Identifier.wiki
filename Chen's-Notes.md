@@ -1,5 +1,16 @@
 # Developer Notes for Jia-Yi Chen
 
+## Week 4: Feb 11 - Feb 15
+* SDLC team meeting at 2:00PM on Tuesday, February 12 in the Science Library
+  * Stand-up meeting
+    * Storms: Took pictures for dataset, used script to prepare images for ML
+    * Dietz: Finished app icon and loading screen
+    * Lawson: Found code for saving pictures from the AR scene
+    * Chen: Found an initial algorithm to use to identify poker hands given a set of cards
+  * 
+**Plans**
+* Work on Ethics essay
+
 ## Week 3: Feb 4 - Feb 8
 * SDLC team meeting at 2:00PM on Tuesday, February 5 in the Science Library.
   * Established biweekly sprint sessions.
