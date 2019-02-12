@@ -1,6 +1,7 @@
 # Developer Notes for Jia-Yi Chen
 
 ## Week 4: Feb 11 - Feb 15
+**Completed**
 * SDLC team meeting at 2:00PM on Tuesday, February 12 in the Science Library
   * Stand-up meeting
     * Storms: Took pictures for dataset, used script to prepare images for ML
@@ -12,6 +13,7 @@
 * Work on Ethics essay
 
 ## Week 3: Feb 4 - Feb 8
+**Completed**
 * SDLC team meeting at 2:00PM on Tuesday, February 5 in the Science Library.
   * Established biweekly sprint sessions.
   * Discussed next assignment, Project Plan, such as how to divide up work on it and when to work on it.
@@ -34,6 +36,7 @@
 * Work on developing hand algorithm.
 
 ## Week 2: Jan 28 - Feb 1
+**Completed**
 * SDLC team meeting at 2:00PM on Tuesday, January 29 to discuss beginning steps for project, documentation platform, etc.
   * Collin gave a walkthrough on how to use a GitHub page for the project, e.g. structure, pull requests, requirements
   * Discussed various add-ons to improve working experience on GitHub, e.g. ZenHub, Travis CI
@@ -47,6 +50,7 @@
 * Explore GitHub and its functions.
 
 ## Week 1: Jan 21 - Jan 25
+**Completed**
 * Met with the client, Patrick McDaniel from Lexmark, at 4:00PM on Friday, January 25 in the class room to discuss project details.
   * Project consists of developing an app that is able to scan five cards and determine whether any poker hand combinations are present.
   * The project is in anticipation of AR glasses to help those in need (e.g. elderly) solve printer issues at home using AR.
