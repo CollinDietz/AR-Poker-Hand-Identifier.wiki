@@ -3,12 +3,13 @@
 ## Week 4: Feb 11 - Feb 15
 **Completed**
 * SDLC team meeting at 2:00PM on Tuesday, February 12 in the Science Library
-  * Stand-up meeting
+  * Stand-up meeting: Progress report for mid-sprint
     * Storms: Took pictures for dataset, used script to prepare images for ML
     * Dietz: Finished app icon and loading screen
     * Lawson: Found code for saving pictures from the AR scene
     * Chen: Found an initial algorithm to use to identify poker hands given a set of cards
-  * 
+  * Enabled git configurations for local repo
+
 **Plans**
 * Work on Ethics essay
 
