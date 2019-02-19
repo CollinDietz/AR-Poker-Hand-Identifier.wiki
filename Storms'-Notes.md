@@ -54,7 +54,16 @@ Stand-up Meeting 02/06/19
 ------------------------------------------------------------------------------------------------------------------
 Team Meeting 02/12/19
 * Went over everyone's progress on the sprint
-
+------------------------------------------------------------------------------------------------------------------
+Team Meeting 02/19/19
+* Closed sprint and discussed obstacles in the way of progress on current sprint items. 
+* Hand-calculation algorithm by Chen is on the way. 
+* Collin has finished updating icons. 
+* Tyler nearly has functionality to save images from ar-camera. 
+* I am close to being able to produce synthetic data
+* Opted to stop progress on code and app-related tasks until we've completed the design document due Friday
+* Opened new sprint titled: The Real First Sprint 
+------------------------------------------------------------------------------------------------------------------
 
 
 
