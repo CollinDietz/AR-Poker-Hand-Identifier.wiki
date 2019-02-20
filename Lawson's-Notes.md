@@ -51,7 +51,7 @@
 * Explore GitHub and its functions.
 
 
-***Notes From First Client Meeting***
+## Notes From First Client Meeting
 **Project Reqs**
 *Using IOS Platform
 *Identify whole poker hand at once
