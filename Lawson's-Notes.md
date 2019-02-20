@@ -1,6 +1,20 @@
 # Developer Notes for Tyler Lawson
 
-## First Team Meeting 
+## Team meeting 02/05/19
+Meeting:
+* We established that a sprint is 2 weeks.
+* Weekly meeting time to be on Tuesdays at 2pm.
+
+Sprint Items:
+
+* Generate poker card training data set
+* Develop an algorithm to calculate hand-types from a list of cards present
+* Be able to pipe image data from ARkit (to be used in coreML model)
+* Have Travis CI auto-upload stable releases to a common googledrive/dropbox for easy access
+
+ToDo:
+
+* I will begin looking into piping images from ARkit
 
 ## Meeting with Client, Patrick from Lexmark
 ### Project Requirements
