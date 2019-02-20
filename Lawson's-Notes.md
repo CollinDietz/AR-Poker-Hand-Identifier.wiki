@@ -5,7 +5,7 @@ Meeting:
 * We are in the middle of sprint so we discussed hurdles and progress on current ticket items for each teammate
 
 ToDo:
-I will continue to make progress on piping image data from AR scene.
+* I will continue to make progress on piping image data from AR scene.
 
 ## Team meeting 02/05/19
 Meeting:
