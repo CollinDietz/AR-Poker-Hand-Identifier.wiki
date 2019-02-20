@@ -9,9 +9,10 @@
     * Lawson: Found code for saving pictures from the AR scene
     * Chen: Found an initial algorithm to use to identify poker hands given a set of cards
   * Enabled git configurations for local repo
+* Completed draft of Ethics Essay
 
 **Plans**
-* Work on Ethics essay
+* Learn swift to convert algorithm into usable code
 
 ## Week 3: Feb 4 - Feb 8
 **Complete**
