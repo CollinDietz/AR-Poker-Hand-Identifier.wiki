@@ -1,5 +1,16 @@
 # Developer Notes for Tyler Lawson
 
+## Team Meeting 02/19/19
+Meeting:
+* Today was the last day of our first sprint, and not all items were completed.
+* We discussed how to proceed and why items from first sprint were not finished.
+* Began the second sprint and completed a more in depth schedule of entire project.
+
+ToDo:
+* Understand why I have a bug in image piping code
+* Establish Story Points for completed schedule of future ticket items
+* Complete design document and associated deliverables 
+
 ## Team Meeting 02/12/19
 Meeting:
 * We are in the middle of sprint so we discussed hurdles and progress on current ticket items for each teammate
