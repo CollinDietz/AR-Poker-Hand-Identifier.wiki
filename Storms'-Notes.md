@@ -64,6 +64,16 @@ Team Meeting 02/19/19
 * Opted to stop progress on code and app-related tasks until we've completed the design document due Friday
 * Opened new sprint titled: The Real First Sprint 
 ------------------------------------------------------------------------------------------------------------------
+Stand-up Meeting 02/22/19
+I've been working on developing a script to generate a bunch of synthetic data of card hands to train the ml
+
+got hung up on the detection of cards from image and detection of suit and number surface
+
+instead we're manually cropping cards to the same size now s.t. number and suit are in same location in each image
+
+just have to automate some random generation of scenes now and we'll have data
+
+
 
 
 
