@@ -9,6 +9,7 @@
     * Lawson: Worked on code for AR scene.
     * Storms: Continued building the dataset.
   * Sprint #2: _The Actual First Sprint_
+    * Continuation of the last sprint
   * Decided to start new sprint continuing work from the previous due to lack of progress.
   * Decided to halt development to work on Project Plan.
   * Dietz assisted Storms in dataset obstacles. 
