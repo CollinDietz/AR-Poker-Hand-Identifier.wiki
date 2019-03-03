@@ -1,5 +1,10 @@
 # Developer Notes for Tyler Lawson
+## Team Meeting 02/26/19
+Meeting:
+* We didn't meet today, but agreed to continue work on current ticket items.
 
+ToDo:
+* Work on Architecture assignment and presentation. 
 ## Team Meeting 02/19/19
 Meeting:
 * Today was the last day of our first sprint, and not all items were completed.
