@@ -65,14 +65,21 @@ Team Meeting 02/19/19
 * Opened new sprint titled: The Real First Sprint 
 ------------------------------------------------------------------------------------------------------------------
 Stand-up Meeting 02/22/19
-I've been working on developing a script to generate a bunch of synthetic data of card hands to train the ml
-
-got hung up on the detection of cards from image and detection of suit and number surface
-
-instead we're manually cropping cards to the same size now s.t. number and suit are in same location in each image
-
-just have to automate some random generation of scenes now and we'll have data
-
+What I've been working on:
+* Developing a script to generate a bunch of synthetic data of card hands to train the ML
+Issues:
+* I've been stuck on the auto detection of cards from image s.t. the script then gets the right location for the suit and number of card
+What I will be doing:
+* If I can't get past some bugs in the detection of cards, I'll manually crop cards to the same size s.t. number and suit are in same location in each image of card
+------------------------------------------------------------------------------------------------------------------
+Meeting w/ Collin 03/04/19
+* Having recently finished the data-generation script, we now have capability to make as many 2 or 3 card synthetic images as we need to train
+* Met with Collin to to start looking into YOLO and how to train/ how much data we will need
+------------------------------------------------------------------------------------------------------------------
+Team meeting 03/05/19
+* Met at Presentation U to finalize our Architecture presentation for tomorrow in class
+* Ended sprint 2 and began sprint 3: Third Time's the/a Charm
+------------------------------------------------------------------------------------------------------------------
 
 
 
