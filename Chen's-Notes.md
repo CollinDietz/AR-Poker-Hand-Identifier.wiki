@@ -1,8 +1,39 @@
 # Developer Notes for Jia-Yi Chen
 
+## Week 8: Mar 11 - 15
+**SPRING BREAK**
+
+## Week 7: Mar 4 - Mar 8
+**Complete**
+* Completed Architecture presentation.
+* Scheduled Presentation U session for Tuesday, March 5 at 2:30PM.
+* SDLC team meeting at 2:00PM on Tuesday, March 5 in W.T. Young Library.
+  * Discussed presentation plans for following Presentation U session.
+* Presented Architecture presentation at Presentation U.
+* Revised Architecture presentation based on feedback from Presentation U session.
+* Presented Architecture presentation in class.
+
+**Plans**
+* Convert poker hand algorithm to usable code.
+
+## Week 6: Feb 25 - Mar 1
+**Complete**
+* SDLC team meeting sans Dietz and Lawson at 1:45PM on Tuesday, February 26 in Whitehall.
+  * Discussed Python script used to develop dataset as well as ways to optimize efficiency in running algorithm.
+  * Consulted with Storms on a poker hand algorithm.
+  * Discussed plans for upcoming Architecture document.
+* Worked on and completed Architecture document for deadline.
+* Copy edited Architecture document for style and consistency.
+* Worked on Architecture presentation.
+
+**Plans**
+* Complete Architecture presentation.
+* Schedule Presentation U session.
+* Convert poker hand algorithm to usable code.
+
 ## Week 5: Feb 18 - Feb 22
 **Complete**
-* SDLV team meeting at 3:30PM on Tuesday, February 19 in the Innovation Center.
+* SDLC team meeting at 3:30PM on Tuesday, February 19 in the Innovation Center.
   * Stand-up meeting: Progress report for end of sprint #1
     * Dietz: Started initial Project Plan drafts.
     * Chen: Found a better algorithm in Swift 2 to use for the project.
