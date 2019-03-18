@@ -74,13 +74,23 @@ What I will be doing:
 ------------------------------------------------------------------------------------------------------------------
 Meeting w/ Collin 03/04/19
 * Having recently finished the data-generation script, we now have capability to make as many 2 or 3 card synthetic images as we need to train
-* Met with Collin to to start looking into YOLO and how to train/ how much data we will need
+* Met with Collin to start looking into YOLO and how to train/ how much data we will need
 ------------------------------------------------------------------------------------------------------------------
 Team meeting 03/05/19
 * Met at Presentation U to finalize our Architecture presentation for tomorrow in class
 * Ended sprint 2 and began sprint 3: Third Time's the/a Charm
 ------------------------------------------------------------------------------------------------------------------
+03/05/19
+* Ran script to convert image xml files to image text files for yolo training based on ------>
 
+     https://github.com/geaxgx/playing-card-detection/blob/master/convert_voc_yolo.py
+
+* Started training YOLO model based on ---> 
+
+     https://pjreddie.com/darknet/yolo/
+
+* Model training without graphics is REALLY slow. I looked into training with Nvidia CUDA and my graphics card, but found that the installer for the linux drivers was broken. We need to decide whether we want to train without a graphics card (slow), or try to get drivers and a development environment for a non-linux OS (with working drivers)
+------------------------------------------------------------------------------------------------------------------
 
 
 
