@@ -1,7 +1,7 @@
 # Developer Notes for Jia-Yi Chen
 
 ## Week 8: Mar 11 - 15
-**SPRING BREAK**
+* No work due to Spring Break.
 
 ## Week 7: Mar 4 - Mar 8
 **Complete**
