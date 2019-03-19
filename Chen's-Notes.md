@@ -1,7 +1,11 @@
 # Developer Notes for Jia-Yi Chen
 
 ## Week 8: Mar 11 - 15
+**Complete**
 * No work due to Spring Break.
+
+**Plans**
+* Convert poker hand algorithm to usable code.
 
 ## Week 7: Mar 4 - Mar 8
 **Complete**
@@ -9,6 +13,8 @@
 * Scheduled Presentation U session for Tuesday, March 5 at 2:30PM.
 * SDLC team meeting at 2:00PM on Tuesday, March 5 in W.T. Young Library.
   * Discussed presentation plans for following Presentation U session.
+  * Sprint #3: _Third Times The/A Charm_
+    * Continuation of the last sprint
 * Presented Architecture presentation at Presentation U.
 * Revised Architecture presentation based on feedback from Presentation U session.
 * Presented Architecture presentation in class.
