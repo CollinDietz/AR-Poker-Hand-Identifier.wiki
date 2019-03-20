@@ -102,6 +102,7 @@
     * Work on being able to pipe image data from ARKit to be used in CoreML model.
     * Set up Travis CI to auto-upload stable releases to a common GoogleDrive/Dropbox for ease of access.
   * Discuss topics for upcoming SCRUM meeting with Jeff.
+* SCRUM Meeting with Jeff during class on Wednesday, February 6, to discuss project status.
 
 **Plans**
 * Work on Project Plan based on rubric.
