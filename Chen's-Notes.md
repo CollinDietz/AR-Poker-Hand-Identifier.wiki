@@ -39,6 +39,7 @@
 * Worked on and completed Architecture document for deadline.
 * Copy edited Architecture document for style and consistency.
 * Worked on Architecture presentation.
+* Complete Team Member Evaluation Form.
 
 **Plans**
 * Complete Architecture presentation.
@@ -62,6 +63,7 @@
 * Revised Ethics Essay.
 * Worked on Requirements Specification document.
 * Copy edited Project Plan documents for style and consistency.
+* SCRUM Meeting with Jeff during class on Friday, February 22, to discuss project status.
 
 **Plans**
 * Learn Swift 4 to convert algorithm to usable code
