@@ -1,8 +1,16 @@
 # Developer Notes for Jia-Yi Chen
 
-## Week 8: Mar 11 - 15
+## Week 9: Mar 18 - Mar 22
 **Complete**
-* No work due to Spring Break.
+* No meeting due to status updates through Slack.
+* SCRUM Meeting with Jeff during class on Monday, March 18, to discuss project status.
+
+**Plans**
+* Continue learning swift and convert poker hand algorithm into usable code.
+
+## Week 8: Mar 11 - Mar 15
+**Complete**
+* No meeting due to Spring Break.
 
 **Plans**
 * Convert poker hand algorithm to usable code.
@@ -121,7 +129,7 @@
   * Most of the project has been completed from the past semester's group, however, their app is only able to scan cards one-by-one.
     * Our app should be able to view all five cards.
   * Current progress is available on http://github.com/hanleyweng/CoreML-in-ARKit
-  * If  we're unable to combine APIs, sending data off to an outside ML app is a possibility.
+  * If we're unable to combine APIs, sending data off to an outside ML app is a possibility.
   * Keep background consistent, such as the green of a poker table.
   * Focus on a set view above the cards looking down; do not worry about angles.
   * Poker type is standard five-card draw.
