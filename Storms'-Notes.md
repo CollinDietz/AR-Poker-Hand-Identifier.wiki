@@ -92,5 +92,11 @@ Team meeting 03/05/19
 * Model training without graphics is REALLY slow. I looked into training with Nvidia CUDA and my graphics card, but found that the installer for the linux drivers was broken. We need to decide whether we want to train without a graphics card (slow), or try to get drivers and a development environment for a non-linux OS (with working drivers)
 ------------------------------------------------------------------------------------------------------------------
 
+4/02/19
 
+Having read more on YOLO, I'm giving training another shot. I realized that I didn't correctly change the darknet/data/cards.names file (which contains class labels), so our first trained model saw images of frisbees instead of poker cards. I've also edited the darknet/cfg/yolo-cards.cfg (training configuration settings) according to this guide:
 
+--> https://github.com/AlexeyAB/darknet/#how-to-train-to-detect-your-custom-objects
+
+Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix.
+------------------------------------------------------------------------------------------------------------------
