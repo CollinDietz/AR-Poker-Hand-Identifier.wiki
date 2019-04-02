@@ -93,10 +93,13 @@ Team meeting 03/05/19
 ------------------------------------------------------------------------------------------------------------------
 
 4/02/19
+Met with Collin today to test initially trained model. 
 
 Having read more on YOLO, I'm giving training another shot. I realized that I didn't correctly change the darknet/data/cards.names file (which contains class labels), so our first trained model saw images of frisbees instead of poker cards. I've also edited the darknet/cfg/yolo-cards.cfg (training configuration settings) according to this guide:
 
 --> https://github.com/AlexeyAB/darknet/#how-to-train-to-detect-your-custom-objects
 
 Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix.
+
+
 ------------------------------------------------------------------------------------------------------------------
