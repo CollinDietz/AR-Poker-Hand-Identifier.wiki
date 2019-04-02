@@ -99,7 +99,10 @@ Having read more on YOLO, I'm giving training another shot. I realized that I di
 
 --> https://github.com/AlexeyAB/darknet/#how-to-train-to-detect-your-custom-objects
 
-Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix.
+Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix. EDIT: Fixed this by setting the filter variable to 171 (9/3 * (52+5) = 171) in each single [convolution] layer above each [yolo] layer.
+
+Looking into installing cuda again
+
 
 
 ------------------------------------------------------------------------------------------------------------------
