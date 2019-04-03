@@ -101,8 +101,12 @@ Having read more on YOLO, I'm giving training another shot. I realized that I di
 
 Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix. EDIT: Fixed this by setting the filter variable to 171 (9/3 * (52+5) = 171) in each single [convolution] layer above each [yolo] layer.
 
-Looking into installing cuda again
+Looking into installing cuda again. EDIT: Still have not been able to get cuda working. I've removed all nvidia software, installed the .deb file, and added cuda to path (all according to this: 
 
+--> https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
+with no luck. Still can't get nvidia-smi to give any output other than "can't communicate with the Nvidia Driver..."
+
+Running on CPU still. Hoping to have a model trained which at least gives some probability to the correct classes by tomorrow.
 
 ------------------------------------------------------------------------------------------------------------------
