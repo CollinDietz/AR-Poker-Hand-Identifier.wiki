@@ -92,7 +92,7 @@ Team meeting 03/05/19
 * Model training without graphics is REALLY slow. I looked into training with Nvidia CUDA and my graphics card, but found that the installer for the linux drivers was broken. We need to decide whether we want to train without a graphics card (slow), or try to get drivers and a development environment for a non-linux OS (with working drivers)
 ------------------------------------------------------------------------------------------------------------------
 
-4/02/19
+04/02/19
 Met with Collin today to test initially trained model. 
 
 Having read more on YOLO, I'm giving training another shot. I realized that I didn't correctly change the darknet/data/cards.names file (which contains class labels), so our first trained model saw images of frisbees instead of poker cards. I've also edited the darknet/cfg/yolo-cards.cfg (training configuration settings) according to this guide:
@@ -109,4 +109,29 @@ with no luck. Still can't get nvidia-smi to give any output other than "can't co
 
 Running on CPU still. Hoping to have a model trained which at least gives some probability to the correct classes by tomorrow.
 
+------------------------------------------------------------------------------------------------------------------
+04/03/19
+I asked Patrick if previous teams had any issues with long training times (I don't think it's likely that most people have access to expensive GPUs) and he said that he hadn't heard any problems from previous groups in that area. He also gave us a previous group's trained model. Looking into the model's meta data, we saw that they chose to use yolo-darknet to train as well. 
+
+Through reading Cuda and ubuntu forums, I think it's likely that Cuda isn't able to detect my GPU because I'm running Ubuntu in a linux subsystem. This means that Windows "owns" the GPU and won't give "ownership" to the subsystem for it to use.
+------------------------------------------------------------------------------------------------------------------
+04/04/19
+To get around the subsystem problem, I think an entire Linux install is the right option. Following this guide:
+
+   --> https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/
+
+I'm going to try to install ubuntu alongside my Windows installation on my PC.
+
+Having issues with the install, getting this error : https://askubuntu.com/questions/65830/errno-5-input-output-error-when-trying-to-install
+
+Trying on Tyler's PC, getting an error pertaining to the /efi partition on the boot media
+------------------------------------------------------------------------------------------------------------------
+04/05/19
+Meeting with Tyler and Collin to try to get a working install of Ubuntu
+
+After swapping target drives and getting a different USB to flash the boot media onto, we have Ubuntu running on my PC. Cuda install went relatively smoothly and (finally) I have a system that can recognize my graphics card. Reinstalled darknet and reset the .cfg and .data files. Cloned our repo and generated a small number of images to test darknet training on.
+
+Training is now about 500x times faster. Ran the training for about 20 minutes to check output, and we made sure that the model is at least predicting correct classifiers. 
+
+I'm going to run the generate-data script overnight to generate 30,000 training images.
 ------------------------------------------------------------------------------------------------------------------
