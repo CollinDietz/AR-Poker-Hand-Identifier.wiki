@@ -114,6 +114,7 @@ Running on CPU still. Hoping to have a model trained which at least gives some p
 I asked Patrick if previous teams had any issues with long training times (I don't think it's likely that most people have access to expensive GPUs) and he said that he hadn't heard any problems from previous groups in that area. He also gave us a previous group's trained model. Looking into the model's meta data, we saw that they chose to use yolo-darknet to train as well. 
 
 Through reading Cuda and ubuntu forums, I think it's likely that Cuda isn't able to detect my GPU because I'm running Ubuntu in a linux subsystem. This means that Windows "owns" the GPU and won't give "ownership" to the subsystem for it to use.
+
 ------------------------------------------------------------------------------------------------------------------
 04/04/19
 To get around the subsystem problem, I think an entire Linux install is the right option. Following this guide:
