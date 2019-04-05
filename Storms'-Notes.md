@@ -125,6 +125,7 @@ I'm going to try to install ubuntu alongside my Windows installation on my PC.
 Having issues with the install, getting this error : https://askubuntu.com/questions/65830/errno-5-input-output-error-when-trying-to-install
 
 Trying on Tyler's PC, getting an error pertaining to the /efi partition on the boot media
+
 ------------------------------------------------------------------------------------------------------------------
 04/05/19
 Meeting with Tyler and Collin to try to get a working install of Ubuntu
@@ -134,4 +135,5 @@ After swapping target drives and getting a different USB to flash the boot media
 Training is now about 500x times faster. Ran the training for about 20 minutes to check output, and we made sure that the model is at least predicting correct classifiers. 
 
 I'm going to run the generate-data script overnight to generate 30,000 training images.
+
 ------------------------------------------------------------------------------------------------------------------
