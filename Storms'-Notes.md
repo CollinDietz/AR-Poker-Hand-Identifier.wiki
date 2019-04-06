@@ -138,3 +138,11 @@ Training is now about 500x times faster. Ran the training for about 20 minutes t
 I'm going to run the generate-data script overnight to generate 30,000 training images.
 
 ------------------------------------------------------------------------------------------------------------------
+04/06/19
+Ended up generating 25000 2 card scenes and 25000 3 cards scenes to train on. 
+
+Having an issue where early iterations of the trained model aren't detecting ANYTHING, while even earlier iterations are detecting WAY too many cards, so hopefully training for longer cleans that up.
+
+After reading a fair bit online about the differences between pjreddie's darknet (https://github.com/pjreddie/darknet) and alexeyAB's fork (https://github.com/AlexeyAB/darknet), it seems that the latter is a bit more optimized, so Collin and I elected to go with that one for training instead. 
+
+------------------------------------------------------------------------------------------------------------------
