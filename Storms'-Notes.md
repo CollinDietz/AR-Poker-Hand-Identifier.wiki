@@ -90,66 +90,66 @@ Team meeting 03/05/19
 ------------------------------------------------------------------------------------------------------------------
 
 04/02/19
-Met with Collin today to test initially trained model. 
+* Met with Collin today to test initially trained model. 
 
-Having read more on YOLO, I'm giving training another shot. I realized that I didn't correctly change the darknet/data/cards.names file (which contains class labels), so our first trained model saw images of frisbees instead of poker cards. I've also edited the darknet/cfg/yolo-cards.cfg (training configuration settings) according to this guide:
+* Having read more on YOLO, I'm giving training another shot. I realized that I didn't correctly change the darknet/data/cards.names file (which contains class labels), so our first trained model saw images of frisbees instead of poker cards. I've also edited the darknet/cfg/yolo-cards.cfg (training configuration settings) according to this guide:
 
 --> https://github.com/AlexeyAB/darknet/#how-to-train-to-detect-your-custom-objects
 
-Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix. EDIT: Fixed this by setting the filter variable to 171 (9/3 * (52+5) = 171) in each single [convolution] layer above each [yolo] layer.
+* Currently having an issues with the filter and classes variables in cfg causing a floating point error? Working with Collin right now to fix. EDIT: Fixed this by setting the filter variable to 171 (9/3 * (52+5) = 171) in each single [convolution] layer above each [yolo] layer.
 
-Looking into installing cuda again. EDIT: Still have not been able to get cuda working. I've removed all nvidia software, installed the .deb file, and added cuda to path (all according to this: 
+* Looking into installing cuda again. EDIT: Still have not been able to get cuda working. I've removed all nvidia software, installed the .deb file, and added cuda to path (all according to this: 
 
 --> https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
-with no luck. Still can't get nvidia-smi to give any output other than "can't communicate with the Nvidia Driver..."
+  with no luck. Still can't get nvidia-smi to give any output other than "can't communicate with the Nvidia Driver..."
 
-Running on CPU still. Hoping to have a model trained which at least gives some probability to the correct classes by tomorrow.
+* Running on CPU still. Hoping to have a model trained which at least gives some probability to the correct classes by tomorrow.
 
 ------------------------------------------------------------------------------------------------------------------
 04/03/19
-I asked Patrick if previous teams had any issues with long training times (I don't think it's likely that most people have access to expensive GPUs) and he said that he hadn't heard any problems from previous groups in that area. He also gave us a previous group's trained model. Looking into the model's meta data, we saw that they chose to use yolo-darknet to train as well. 
+* I asked Patrick if previous teams had any issues with long training times (I don't think it's likely that most people have access to expensive GPUs) and he said that he hadn't heard any problems from previous groups in that area. He also gave us a previous group's trained model. Looking into the model's meta data, we saw that they chose to use yolo-darknet to train as well. 
 
-Through reading Cuda and ubuntu forums, I think it's likely that Cuda isn't able to detect my GPU because I'm running Ubuntu in a linux subsystem. This means that Windows "owns" the GPU and won't give "ownership" to the subsystem for it to use.
+* Through reading Cuda and ubuntu forums, I think it's likely that Cuda isn't able to detect my GPU because I'm running Ubuntu in a linux subsystem. This means that Windows "owns" the GPU and won't give "ownership" to the subsystem for it to use.
 
 ------------------------------------------------------------------------------------------------------------------
 04/04/19
-To get around the subsystem problem, I think an entire Linux install is the right option. Following this guide:
+* To get around the subsystem problem, I think an entire Linux install is the right option. Following this guide:
 
    --> https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/
 
-I'm going to try to install ubuntu alongside my Windows installation on my PC.
+* I'm going to try to install ubuntu alongside my Windows installation on my PC.
 
-Having issues with the install, getting this error : https://askubuntu.com/questions/65830/errno-5-input-output-error-when-trying-to-install
+* Having issues with the install, getting this error : https://askubuntu.com/questions/65830/errno-5-input-output-error-when-trying-to-install
 
-Trying on Tyler's PC, getting an error pertaining to the /efi partition on the boot media
+* Trying on Tyler's PC, getting an error pertaining to the /efi partition on the boot media
 
 ------------------------------------------------------------------------------------------------------------------
 04/05/19
-Meeting with Tyler and Collin to try to get a working install of Ubuntu
+* Meeting with Tyler and Collin to try to get a working install of Ubuntu
 
-After swapping target drives and getting a different USB to flash the boot media onto, we have Ubuntu running on my PC. Cuda install went relatively smoothly and (finally) I have a system that can recognize my graphics card. Reinstalled darknet and reset the .cfg and .data files. Cloned our repo and generated a small number of images to test darknet training on.
+* After swapping target drives and getting a different USB to flash the boot media onto, we have Ubuntu running on my PC. Cuda install went relatively smoothly and (finally) I have a system that can recognize my graphics card. Reinstalled darknet and reset the .cfg and .data files. Cloned our repo and generated a small number of images to test darknet training on.
 
-Training is now about 500x times faster. Ran the training for about 20 minutes to check output, and we made sure that the model is at least predicting correct classifiers. 
+* Training is now about 500x times faster. Ran the training for about 20 minutes to check output, and we made sure that the model is at least predicting correct classifiers. 
 
-I'm going to run the generate-data script overnight to generate 30,000 training images.
+* I'm going to run the generate-data script overnight to generate 30,000 training images.
 
 ------------------------------------------------------------------------------------------------------------------
 04/06/19
-Ended up generating 25000 2 card scenes and 25000 3 cards scenes to train on. 
+* Ended up generating 25000 2 card scenes and 25000 3 cards scenes to train on. 
 
-Having an issue where early iterations of the trained model aren't detecting ANYTHING, while even earlier iterations are detecting WAY too many cards, so hopefully training for longer cleans that up.
+* Having an issue where early iterations of the trained model aren't detecting ANYTHING, while even earlier iterations are detecting WAY too many cards, so hopefully training for longer cleans that up.
 
-After reading a fair bit online about the differences between pjreddie's darknet (https://github.com/pjreddie/darknet) and alexeyAB's fork (https://github.com/AlexeyAB/darknet), it seems that the latter is a bit more optimized, so Collin and I elected to go with that one for training instead. 
+* After reading a fair bit online about the differences between pjreddie's darknet (https://github.com/pjreddie/darknet) and alexeyAB's fork (https://github.com/AlexeyAB/darknet), it seems that the latter is a bit more optimized, so Collin and I elected to go with that one for training instead. 
 
-After training for 1500 iterations on the forked darknet, the model is getting decent at detecting distinct cards and starting to wet its feet with labeling them correctly. Hoping that we start to see some real progress soon, otherwise I might look to change up the training parameters/configuration
+* After training for 1500 iterations on the forked darknet, the model is getting decent at detecting distinct cards and starting to wet its feet with labeling them correctly. Hoping that we start to see some real progress soon, otherwise I might look to change up the training parameters/configuration
 
-After not a lot of improvement between iterations 1500 and 2500, I'm going to start training again from iteration 1600 (i saved a weights file from this spot) with lowered learning rate from .001 to .0001. Letting it run overnight, will compare results in the morning.
+* After not a lot of improvement between iterations 1500 and 2500, I'm going to start training again from iteration 1600 (i saved a weights file from this spot) with lowered learning rate from .001 to .0001. Letting it run overnight, will compare results in the morning.
 
-Also looked into generating 3D models for AR scene labeling. Downloaded blender and created a "6H" model to test placement tomorrow.
+* Also looked into generating 3D models for AR scene labeling. Downloaded blender and created a "6H" model to test placement tomorrow.
 
 ------------------------------------------------------------------------------------------------------------------
 04/07/19
-After running all night, we're up to 4900 iterations. Average IoU is looking to be about .8 and loss is looking at about .35. It runs really, really well on our testing data, but I've downloaded some pictures from the internet and it doesn't seem to perform as well. Either way, we have time to improve on it - but I'd like to get it converted to keras and then CoreML format to put in the app to begin working around.
+* After running all night, we're up to 4900 iterations. Average IoU is looking to be about .8 and loss is looking at about .35. It runs really, really well on our testing data, but I've downloaded some pictures from the internet and it doesn't seem to perform as well. Either way, we have time to improve on it - but I'd like to get it converted to keras and then CoreML format to put in the app to begin working around.
 
 ------------------------------------------------------------------------------------------------------------------
