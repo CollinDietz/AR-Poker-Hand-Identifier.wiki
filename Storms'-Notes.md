@@ -14,10 +14,8 @@ Notes:
 Stand-up meeting 01/30/19
 
 * Classes were cancelled university-wide today, so we are recording progress here rather than our scheduled meeting with Jeff
-
 * Last Week:
 * Met with Patrick from Lexmark to establish project goals, specifications, and future channels of communication
-
 * This Week:
 * We've established a project repository at https://github.com/CollinDietz/AR-Poker-Hand-Identifier
 * We've met to discuss our initial thoughts including how we believe best to divide up labor
@@ -27,7 +25,6 @@ Stand-up meeting 01/30/19
 * I have been familiarizing myself with GitHub and the two new technologies that Collin has included
 * We will work together to complete the Requirements Elicitation/Use Case Modeling assignment due on 01/31/19
  Roadblocks:
-
 * The project itself is pretty broad - it can be hard to decided where to dive in first
 ------------------------------------------------------------------------------------------------------------------
 Team meeting 02/05/19
@@ -150,5 +147,9 @@ After training for 1500 iterations on the forked darknet, the model is getting d
 After not a lot of improvement between iterations 1500 and 2500, I'm going to start training again from iteration 1600 (i saved a weights file from this spot) with lowered learning rate from .001 to .0001. Letting it run overnight, will compare results in the morning.
 
 Also looked into generating 3D models for AR scene labeling. Downloaded blender and created a "6H" model to test placement tomorrow.
+
+------------------------------------------------------------------------------------------------------------------
+04/07/19
+After running all night, we're up to 4900 iterations. Average IoU is looking to be about .8 and loss is looking at about .35. It runs really, really well on our testing data, but I've downloaded some pictures from the internet and it doesn't seem to perform as well. Either way, we have time to improve on it - but I'd like to get it converted to keras and then CoreML format to put in the app to begin working around.
 
 ------------------------------------------------------------------------------------------------------------------
