@@ -147,4 +147,8 @@ After reading a fair bit online about the differences between pjreddie's darknet
 
 After training for 1500 iterations on the forked darknet, the model is getting decent at detecting distinct cards and starting to wet its feet with labeling them correctly. Hoping that we start to see some real progress soon, otherwise I might look to change up the training parameters/configuration
 
+After not a lot of improvement between iterations 1500 and 2500, I'm going to start training again from iteration 1600 (i saved a weights file from this spot) with lowered learning rate from .001 to .0001. Letting it run overnight, will compare results in the morning.
+
+Also looked into generating 3D models for AR scene labeling. Downloaded blender and created a "6H" model to test placement tomorrow.
+
 ------------------------------------------------------------------------------------------------------------------
