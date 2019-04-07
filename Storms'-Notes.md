@@ -145,4 +145,6 @@ Having an issue where early iterations of the trained model aren't detecting ANY
 
 After reading a fair bit online about the differences between pjreddie's darknet (https://github.com/pjreddie/darknet) and alexeyAB's fork (https://github.com/AlexeyAB/darknet), it seems that the latter is a bit more optimized, so Collin and I elected to go with that one for training instead. 
 
+After training for 1500 iterations on the forked darknet, the model is getting decent at detecting distinct cards and starting to wet its feet with labeling them correctly. Hoping that we start to see some real progress soon, otherwise I might look to change up the training parameters/configuration
+
 ------------------------------------------------------------------------------------------------------------------
