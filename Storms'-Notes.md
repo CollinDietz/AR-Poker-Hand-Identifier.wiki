@@ -152,4 +152,6 @@ Team meeting 03/05/19
 04/07/19
 * After running all night, we're up to 4900 iterations. Average IoU is looking to be about .8 and loss is looking at about .35. It runs really, really well on our testing data, but I've downloaded some pictures from the internet and it doesn't seem to perform as well. Either way, we have time to improve on it - but I'd like to get it converted to keras and then CoreML format to put in the app to begin working around.
 
+* After a lot of training and tinkering today, the model looks to be in a pretty good spot. I'm adding an an example prediction image to the zenhub issue for reference, but it seems to me that with some tinkering in the app, we can fix whatever detection issues remain (detecting two cards in the same spot, with different confidences)
+
 ------------------------------------------------------------------------------------------------------------------
