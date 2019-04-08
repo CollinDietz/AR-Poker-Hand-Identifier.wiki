@@ -154,4 +154,6 @@ Team meeting 03/05/19
 
 * After a lot of training and tinkering today, the model looks to be in a pretty good spot. I'm adding an an example prediction image to the zenhub issue for reference, but it seems to me that with some tinkering in the app, we can fix whatever detection issues remain (detecting two cards in the same spot, with different confidences)
 
+![desk_poker](https://user-images.githubusercontent.com/15821115/55697053-b85eeb80-598d-11e9-85c7-78eb07ca8ef7.jpg)
+
 ------------------------------------------------------------------------------------------------------------------
