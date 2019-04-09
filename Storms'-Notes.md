@@ -157,3 +157,7 @@ Team meeting 03/05/19
 ![desk_poker](https://user-images.githubusercontent.com/15821115/55697053-b85eeb80-598d-11e9-85c7-78eb07ca8ef7.jpg)
 
 ------------------------------------------------------------------------------------------------------------------
+*Lowered the training rate once again to .00005 and started training from iteration 3000 to see if that yields any further improvement
+
+*Worked with Tyler to add the capability for us to place labels (3❤︎) at variable locations (x,y,z) in the ARkit view
+------------------------------------------------------------------------------------------------------------------
