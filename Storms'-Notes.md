@@ -163,4 +163,9 @@ Team meeting 03/05/19
 
 ------------------------------------------------------------------------------------------------------------------
 04/09/19
+
+* I'm thinking to take model item location output (x,y) and convert it to ARkit (x,y,z) we need to hold the phone level, so that x and y are flush with the surface, and use ARkit's surface detector to get z level. The after the label is placed, the user should be able to move the phone to different angles and the label will stay in the correct visual position. Otherwise, I think we'll have issues getting the label to appear in the correct visual location
+
 Team meeting
+
+*
