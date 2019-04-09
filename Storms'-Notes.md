@@ -160,4 +160,7 @@ Team meeting 03/05/19
 *Lowered the training rate once again to .00005 and started training from iteration 3000 to see if that yields any further improvement
 
 *Worked with Tyler to add the capability for us to place labels (3❤︎) at variable locations (x,y,z) in the ARkit view
+
 ------------------------------------------------------------------------------------------------------------------
+04/09/19
+*Team meeting
