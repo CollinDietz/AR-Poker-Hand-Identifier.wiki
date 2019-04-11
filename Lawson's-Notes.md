@@ -1,4 +1,21 @@
 # Developer Notes for Tyler Lawson
+## Team Meeting 04/08/19
+Progress:
+*Implemented Object placement in iOS and after some research, found a method in one of Apple's APIs that allowed for 3d object creation without the use of 3rd party software. I parameterized the object creation and can now accept x, y, and z coordinates for placement as well as take in a hand value and letter that designates suit. I then programmatically insert a unicode symbol for the desired suit and create a 3d object from that string to be displayed in the AR scene. However, after discussing with the team, we decided that the 2D image from the model would not suffice for providing coordinates for the 3D label placement, so I have been tasked with adding plane detection in the app which would provide us the Z coordinate while the model could provide us with the x and y coordinates.
+
+## Team Meeting 04/05/19
+Meeting:
+*Collin, Jacob and I got together to solve the hardware issue of using Cuda for parallel processing on model creation. We were able to successfully get it up and running on Jacob's computer and the process has sped up considerably. I have also been tasked with using Blender, freeware, to make 3D objects that will eventually be our labels in the AR scene. 
+
+## Team Meeting 04/03/19
+Meeting:
+* After our lates stand up meeting I diverted some effort into helping Jacob with installing a dual boot of Ubuntu such that he might be able to use Nvidia's Cuda software and run his model creation in parallel. The time crunch to generate this model is now starting to pose an issue. I have also offered my computer as a hardware solution since I have 2 graphics cards.
+
+## Team Meeting 03/05/19
+Meeting:
+* Met for practice presentation of architecture assignment and started 3rd sprint. We agreed to continue on current goals and clean up the backlog of issues. 
+
+
 ## Team Meeting 02/26/19
 Meeting:
 * We didn't meet today, but agreed to continue work on current ticket items.
