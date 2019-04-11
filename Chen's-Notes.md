@@ -1,7 +1,7 @@
 # Developer Notes for Jia-Yi Chen
 
 ## Week 9: Mar 18 - Mar 22
-**Complete**
+**Notes**
 * No meeting due to status updates through Slack.
 * SCRUM Meeting with Jeff during class on Monday, March 18, to discuss project status.
 
@@ -9,14 +9,14 @@
 * Continue learning swift and convert poker hand algorithm into usable code.
 
 ## Week 8: Mar 11 - Mar 15
-**Complete**
+**Notes**
 * No meeting due to Spring Break.
 
 **Plans**
 * Convert poker hand algorithm to usable code.
 
 ## Week 7: Mar 4 - Mar 8
-**Complete**
+**Notes**
 * Completed Architecture presentation.
 * Scheduled Presentation U session for Tuesday, March 5 at 2:30PM.
 * SDLC team meeting at 2:00PM on Tuesday, March 5 in W.T. Young Library.
@@ -31,7 +31,7 @@
 * Convert poker hand algorithm to usable code.
 
 ## Week 6: Feb 25 - Mar 1
-**Complete**
+**Notes**
 * SDLC team meeting sans Dietz and Lawson at 1:45PM on Tuesday, February 26 in Whitehall.
   * Discussed Python script used to develop dataset as well as ways to optimize efficiency in running algorithm.
   * Consulted with Storms on a poker hand algorithm.
@@ -47,7 +47,7 @@
 * Convert poker hand algorithm to usable code.
 
 ## Week 5: Feb 18 - Feb 22
-**Complete**
+**Notes**
 * SDLC team meeting at 3:30PM on Tuesday, February 19 in the Innovation Center.
   * Stand-up meeting: Progress report for end of sprint #1
     * Dietz: Started initial Project Plan drafts.
@@ -69,7 +69,7 @@
 * Learn Swift 4 to convert algorithm to usable code
 
 ## Week 4: Feb 11 - Feb 15
-**Complete**
+**Notes**
 * SDLC team meeting at 2:00PM on Tuesday, February 12 in the Science Library.
   * Stand-up meeting: Progress report for mid-sprint #1
     * Dietz: Finished app icon and loading screen.
@@ -85,7 +85,7 @@
 * Learn swift to convert algorithm into usable code.
 
 ## Week 3: Feb 4 - Feb 8
-**Complete**
+**Notes**
 * SDLC team meeting at 2:00PM on Tuesday, February 5 in the Science Library.
   * Established biweekly sprint sessions.
   * Discussed next assignment, Project Plan, such as how to divide up work on it and when to work on it.
@@ -104,7 +104,7 @@
   * Discuss topics for upcoming SCRUM meeting with Jeff.
 * SCRUM Meeting with Jeff during class on Wednesday, February 6, to discuss project status.
 
-**Plans**
+**Notes**
 * Work on Project Plan based on rubric.
 * Work on developing hand algorithm.
 
@@ -119,11 +119,11 @@
 * Completed Requirements document after seeking advice from Jeff on possible use cases.
 * Did not meet with Jeff for SCRUM meeting due to class cancellation.
 
-**Plans**
+**Notes**
 * Explore GitHub and its functions.
 
 ## Week 1: Jan 21 - Jan 25
-**Complete**
+**Notes**
 * Met with the client, Patrick McDaniel from Lexmark, at 4:00PM on Friday, January 25 in the class room to discuss project details.
   * Project consists of developing an app that is able to scan five cards and determine whether any poker hand combinations are present.
   * The project is in anticipation of AR glasses to help those in need (e.g. elderly) solve printer issues at home using AR.
