@@ -1,11 +1,11 @@
 # Developer Notes for Tyler Lawson
 ## Team Meeting 04/08/19
 Progress:
-*Implemented Object placement in iOS and after some research, found a method in one of Apple's APIs that allowed for 3d object creation without the use of 3rd party software. I parameterized the object creation and can now accept x, y, and z coordinates for placement as well as take in a hand value and letter that designates suit. I then programmatically insert a unicode symbol for the desired suit and create a 3d object from that string to be displayed in the AR scene. However, after discussing with the team, we decided that the 2D image from the model would not suffice for providing coordinates for the 3D label placement, so I have been tasked with adding plane detection in the app which would provide us the Z coordinate while the model could provide us with the x and y coordinates.
+* Implemented Object placement in iOS and after some research, found a method in one of Apple's APIs that allowed for 3d object creation without the use of 3rd party software. I parameterized the object creation and can now accept x, y, and z coordinates for placement as well as take in a hand value and letter that designates suit. I then programmatically insert a unicode symbol for the desired suit and create a 3d object from that string to be displayed in the AR scene. However, after discussing with the team, we decided that the 2D image from the model would not suffice for providing coordinates for the 3D label placement, so I have been tasked with adding plane detection in the app which would provide us the Z coordinate while the model could provide us with the x and y coordinates.
 
 ## Team Meeting 04/05/19
 Meeting:
-*Collin, Jacob and I got together to solve the hardware issue of using Cuda for parallel processing on model creation. We were able to successfully get it up and running on Jacob's computer and the process has sped up considerably. I have also been tasked with using Blender, freeware, to make 3D objects that will eventually be our labels in the AR scene. 
+* Collin, Jacob and I got together to solve the hardware issue of using Cuda for parallel processing on model creation. We were able to successfully get it up and running on Jacob's computer and the process has sped up considerably. I have also been tasked with using Blender, freeware, to make 3D objects that will eventually be our labels in the AR scene. 
 
 ## Team Meeting 04/03/19
 Meeting:
