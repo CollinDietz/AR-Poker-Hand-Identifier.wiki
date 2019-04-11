@@ -168,4 +168,11 @@ Team meeting 03/05/19
 
 Team meeting
 
-*
+* Outlined roles for the final few days of developement
+* Collin and I really need to find a way to convert the model from yolo (whether it's tiny yolo or yolo v3) to keras (whether it's keras 1 or 2) to coreml 
+
+We have a tiny yolo model converted to Keras using this repo:
+
+  --> https://github.com/qqwweee/keras-yolo3
+
+------------------------------------------------------------------------------------------------------------------
