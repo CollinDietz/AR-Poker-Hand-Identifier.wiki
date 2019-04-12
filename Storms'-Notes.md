@@ -176,3 +176,9 @@ We have a tiny yolo model converted to Keras using this repo:
   --> https://github.com/qqwweee/keras-yolo3
 
 ------------------------------------------------------------------------------------------------------------------
+04/11/19
+* Tyler, Chen and I got together to do the coding assignment.
+
+* It's looking pretty bleak to be able to convert the keras model to coreml. I'm looking into using Turi create to generate a similar model that can certainly be converted to a coreml model. 
+
+* The first thing I have to do it convert the labels for our images (xml files) into a list of dictionaries that can be read by the Turicreate module.
