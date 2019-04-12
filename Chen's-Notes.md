@@ -1,19 +1,82 @@
 # Developer Notes for Jia-Yi Chen
 
+## Week 12: Apr 8 - Apr 12
+**Notes**
+* SDLC team meeting at 2:00PM on Tuesday, April 9, in the Science Library.
+  * Discussed project updates
+    * Storms: Worked with Tyler and finally got Linux installed and was able to train the ML model.
+    * Dietz: Discussed possible solution to converting ML output into usable form and will work on it.
+    * Lawson: Worked with Storms to install Linux and created initial 3D models for the AR scene. Is to work on plane identification.
+    * Chen: Discussed work on developing the poker hand evaluation algorithm.
+  * Discussed plans to work on upcoming Coding assignment.
+  * Dietz mentioned being absent the upcoming weekend due to travel.
+  * Main issue in integrating the ML model into the app.
+* Finished developing the basic poker hand evaluation algorithm. Still needs app integration and testing.
+  * Brief Description: Creates hand object in which card objects are stored, each containing a rank and suit value. With five cards in a hand, performs conditional check functions for each possible hand by high to low value starting with Royal Flush and ending with High Card, passing through a check if the hand meets its conditions. Is able to output the hand type.
+* SCRUM Meeting with Jeff during class on Wednesday, April 10, to discuss project status.
+  * Was able to complete the poker hand evaluation algorithm.
+  * To work on integrating the app with other modules; waiting to see how ML output will be formatted and how to output into the AR scene.
+  * Team mentioned ML training to be much quicker after running in Linux and being able to take advantage of graphics card processing power.
+  * Jeff reminded Coding assignment due on Friday; class will be speaker with Chic-Fil-A.
+* Added app integration and error cases to the poker hand evaluation algorithm.
+  * Added two possible methods for taking in input from the ML, as single cards and as an array of multiple cards.
+  * Error cases including having too many cards, too little cards, duplicate cards, and non-existent cards.
+* Added unit testing for the poker hand evaluation algorithm to test all hand functions.
+* SDLC team meeting sans Dietz at 2:00PM on Thursday, April 11, in the Science Library.
+  * Discussed plans for upcoming presentations.
+  * Discussed issues with converting ML output into usable format for app.
+  * Worked on the Coding assignment.
+  * Completed the Coding assignment but needed Dietz to check metrics.
+
+**Plans**
+* Work on the Coding presentation
+* Integrate poker hand evaluation algorithm with other modules as needed to finish the app.
+
+## Week 11: Apr 1 - Apr 5
+**Notes**
+* Did not attend team meeting due to having to take a makeup exam.
+* Team mentioned still experiencing difficulties in training the ML model.
+* SCRUM Meeting with Jeff during class on Wednesday, April 3, to discuss project status.
+  * Still to work on poker hand evaluation algorithm.
+  * Was unable to work on project due to attending a research conference the past weekend.
+  * Storms mentioned attempting to use graphic card by messing with Nvidia drivers but did not succeed.
+  * Team mentioned a possible solution to training the ML model issues was to train in Linux.
+* Issue: Difficulties converting poker hand evaluation algorithm to Swift 4 due to a number of changes and many deprecated methods since Swift 2.
+* Issue: Xcode 10 (current version) is only able to convert Swift 3 to Swift 4; Xcode 8 can convert from Swift 2 to Swift 3 but is deprecated.
+* Discovered pseudocode for developing a poker hand evaluation algorithm to be used instead.
+
+**Plans**
+* Continue learning Swift 4.
+* Develop poker hand evaluation algorithm using pseudocode rather than attempting to convert from another source.
+
+## Week 10: Mar 25 - Mar 29
+**Notes**
+* No team meeting due to active work being done on the ML model. 
+* SCRUM Meeting with Jeff during class on Friday, March 29, to discuss project status.
+  * Still to work on poker hand evaluation algorithm.
+  * Concerns with time management due to upcoming travel plans and work being done for other class projects.
+  * Concerns with training the ML model as the current process is too slow due to being unable to utilize graphics card.
+
+**Plans**
+* Continue learning Swift 4.
+* Work on interpreting the poker hand evaluation algorithm and converting it into usable code. 
+
 ## Week 9: Mar 18 - Mar 22
 **Notes**
-* No meeting due to status updates through Slack.
+* No team meeting due to status updates through Slack.
+* Most time spent attempting to understand idiosyncrasies in Swift 4.
 * SCRUM Meeting with Jeff during class on Monday, March 18, to discuss project status.
 
 **Plans**
-* Continue learning swift and convert poker hand algorithm into usable code.
+* Continue learning Swift 4.
+* Work on interpreting the poker hand evaluation algorithm and converting it into usable code.
 
 ## Week 8: Mar 11 - Mar 15
 **Notes**
-* No meeting due to Spring Break.
+* No team meeting due to Spring Break.
 
 **Plans**
-* Convert poker hand algorithm to usable code.
+* Work on interpreting the poker hand evaluation algorithm and converting it into usable code.
 
 ## Week 7: Mar 4 - Mar 8
 **Notes**
@@ -28,13 +91,13 @@
 * Presented Architecture presentation in class.
 
 **Plans**
-* Convert poker hand algorithm to usable code.
+* Work on interpreting the poker hand evaluation algorithm and converting it into usable code.
 
 ## Week 6: Feb 25 - Mar 1
 **Notes**
 * SDLC team meeting sans Dietz and Lawson at 1:45PM on Tuesday, February 26 in Whitehall.
   * Discussed Python script used to develop dataset as well as ways to optimize efficiency in running algorithm.
-  * Consulted with Storms on a poker hand algorithm.
+  * Consulted with Storms on a poker hand evaluation algorithm.
   * Discussed plans for upcoming Architecture document.
 * Worked on and completed Architecture document for deadline.
 * Copy edited Architecture document for style and consistency.
@@ -44,14 +107,14 @@
 **Plans**
 * Complete Architecture presentation.
 * Schedule Presentation U session.
-* Convert poker hand algorithm to usable code.
+* Work on interpreting the poker hand evaluation algorithm and converting it into usable code.
 
 ## Week 5: Feb 18 - Feb 22
 **Notes**
 * SDLC team meeting at 3:30PM on Tuesday, February 19 in the Innovation Center.
   * Stand-up meeting: Progress report for end of sprint #1
     * Dietz: Started initial Project Plan drafts.
-    * Chen: Found a better algorithm in Swift 2 to use for the project.
+    * Chen: Found a better algorithm coded in Swift 2 to use for the project.
     * Lawson: Worked on code for AR scene.
     * Storms: Continued building the dataset.
   * Sprint #2: _The Actual First Sprint_
@@ -66,7 +129,8 @@
 * SCRUM Meeting with Jeff during class on Friday, February 22, to discuss project status.
 
 **Plans**
-* Learn Swift 4 to convert algorithm to usable code
+* Work on interpreting the poker hand evaluation algorithm.
+* Learn Swift 4 to be able to convert the algorithm into code usable for the app.
 
 ## Week 4: Feb 11 - Feb 15
 **Notes**
@@ -82,7 +146,7 @@
 
 **Plans**
 * Work on Project Plan.
-* Learn swift to convert algorithm into usable code.
+* Learn swift to convert poker hand evaluation algorithm into usable code.
 
 ## Week 3: Feb 4 - Feb 8
 **Notes**
@@ -98,7 +162,7 @@
   * Briefly discussed UI designs.
   * Sprint #1: _Somebody Message Patrick_
     * Looking into generating a poker card training dataset for the ML.
-    * Develop an algorithm to calculate the different hands available from a set of given cards.
+    * Develop a poker hand evaluation algorithm to calculate the different hands available from a set of given cards.
     * Work on being able to pipe image data from ARKit to be used in CoreML model.
     * Set up Travis CI to auto-upload stable releases to a common GoogleDrive/Dropbox for ease of access.
   * Discuss topics for upcoming SCRUM meeting with Jeff.
@@ -106,7 +170,7 @@
 
 **Notes**
 * Work on Project Plan based on rubric.
-* Work on developing hand algorithm.
+* Work on developing poker hand evaluation algorithm.
 
 ## Week 2: Jan 28 - Feb 1
 **Complete**
