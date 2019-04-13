@@ -182,3 +182,27 @@ We have a tiny yolo model converted to Keras using this repo:
 * It's looking pretty bleak to be able to convert the keras model to coreml. I'm looking into using Turi create to generate a similar model that can certainly be converted to a coreml model. 
 
 * The first thing I have to do it convert the labels for our images (xml files) into a list of dictionaries that can be read by the Turicreate module.
+------------------------------------------------------------------------------------------------------------------
+04/12/19
+* Wrote a python script (python2.7, because TuriCreate is only compatible with python2) to take the output from generate-data.py (jpgs and xmls) and convert them into a format readable by turicreate (an SFrame). Our SFrame has two columns, images and annotations. I roughly followed this guide:
+    -->https://apple.github.io/turicreate/docs/userguide/object_detection/
+
+*Problems that I ran into: 
+  -Turi Create relies on mxnet, which relies on certain versions of nvidia's cuda. The version 
+   of cuda (8.0) that is required for mxnet (1.1.0) that is required for Turi Create (5.4?) is 
+   not available without some workarounds on Ubuntu 18.04. I could not get the workarounds to 
+   work to get Cuda 8.0 running on my version of Ubuntu, so I installed a fresh Ubuntu 16.04 
+  (which cuda 8.0 is supported by) to my hard drive
+
+  -Turi Create in Ubuntu 16.04 has its own host of compatibility issues. First of all, pip3, 
+   the only version of pip that I found to work to install cv2 and tkinter (both of which are 
+   necessary for my generate-data.py), is broken upon pip3 install -upgrade pip. I got around 
+   this by generating data in my install of Ubuntu 18.04 on my other drive and moving the 
+   files over. I also couldn't get Nvidia's most recent driver install via their run file to 
+   work without getting this --> https://askubuntu.com/questions/149206/how-to-install-nvidia- run, so I used linux's local driver updating system to update to the last driver released for 
+   16.04. 
+  -Putting our images and xml data into an SFrame (so that Turi Create can work with them), 
+   looks to take about 45 minutes if we use all 50000 training images. It seems like Turi 
+   Create sacrifices efficiency for usability 
+  
+------------------------------------------------------------------------------------------------------------------
