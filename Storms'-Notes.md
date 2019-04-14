@@ -206,3 +206,10 @@ We have a tiny yolo model converted to Keras using this repo:
    Create sacrifices efficiency for usability 
   
 ------------------------------------------------------------------------------------------------------------------
+
+4/14/19
+* Trained a turi create model on 500 images for 7000 iterations. Took about 11 hours. Loss got down to about 1.7, which isn't great but isn't terrible. To test this model, I downloaded this xcode project --> https://developer.apple.com/documentation/vision/recognizing_objects_in_live_capture and have been using it as a template. Detection looks pretty poor, so I'm going to train another model.
+
+* To train a better model, I'm generating slightly smaller images for quicker training, and I'm going to feed 4000 into the model for a similar number of iterations as before. Hopefully it can run overnight so we can look into getting a model in the app tomorrow. 
+
+------------------------------------------------------------------------------------------------------------------
