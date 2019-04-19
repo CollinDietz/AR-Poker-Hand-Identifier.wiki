@@ -216,3 +216,5 @@ We have a tiny yolo model converted to Keras using this repo:
 ------------------------------------------------------------------------------------------------------------------
 4/19/19
 * Retrained a decent turi create model on 5000 images, still only hitting about 60 percent accuracy, but it works in the app. Going to spend the remaining time before the demo on integrating model outputs( x,y and type location of card detected) with Tyler's labeling function.
+
+DEV NOTEBOOK WORD COUNT: 2322
