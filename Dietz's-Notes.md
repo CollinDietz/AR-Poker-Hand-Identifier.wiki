@@ -76,8 +76,8 @@ Action Items
 * Update Patrick
 * Make sure everyone can deploy
 
-
-
+<br><br><br>
+Notes:
 - Storms is having a really hard time getting CUDA up and running in the linux subsystem, says the installer is broke. Training is insanely slow without essentially not worthwhile
 - Abandoned using the subsystem, moving to just install linux, Storms says he's getting weird errors while installing ubuntu, which should be pretty easy
 - Worked with Storms last night, got linux installed, the issue was the USB he was using to install, not sure why, but its installed on his PC with the ssd and the graphics card. Got CUDA installed as well, took a bit of time but training is working pretty well at this point. Running overnight to see what we get
