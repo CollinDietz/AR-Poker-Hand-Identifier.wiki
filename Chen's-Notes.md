@@ -1,5 +1,5 @@
 # Developer Notes for Jia-Yi Chen
-* **Developer Notebook Word Count as of April 22, 2019:** 1925
+* **Developer Notebook Word Count as of April 22, 2019:** 2007
 
 ## Week 13: Apr 15 - Apr 19
 **Notes**
@@ -10,7 +10,7 @@
 * SDLC team meeting at 6:00PM on Wednesday, April 17, in the Science Library.
   * Worked on coding presentation
 * Presentation U session at 11:30AM on Thursday, April 18, in FPAT
-* Complete coding presentation
+* Completed coding presentation
 
 **Plans**
 * Work on integration for app
