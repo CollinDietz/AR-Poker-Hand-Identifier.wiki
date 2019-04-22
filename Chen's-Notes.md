@@ -1,4 +1,5 @@
 # Developer Notes for Jia-Yi Chen
+## Developer Notebook Word Count as of April 22, 2019: 1925
 
 ## Week 12: Apr 8 - Apr 12
 **Notes**
