@@ -69,3 +69,5 @@ ToDo:
 * We need to create training data for the machine learning model
 * We need to generalize the app for more than just poker cards potentially
 * This app's main goal is a proof of concept for Lexmark and as such should have proper documentation for future development
+
+## Current Word Count as of 4/22/19 - 1,255
